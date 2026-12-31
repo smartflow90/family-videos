@@ -1,0 +1,9 @@
+{
+ "mika": {"name": "מיקה", "age": "child", "skin": "light", "eyes": "green", "freckles": true,
+  "hair": {"style": "pigtails", "color": "ginger", "bangs": true, "tie": "#6fb0a8"},
+  "top": {"type": "tee", "color": "#ecc866", "print": {"type": "flower", "color": "#e8705f"}},
+  "bottom": {"type": "shorts", "color": "#5b7fa6"}, "shoes": {"type": "sneakers", "color": "#e8705f"}},
+ "saba": {"name": "סבא", "age": "senior", "skin": "medium", "eyes": "blue", "build": "broad", "glasses": "round",
+  "hair": {"style": "bald", "color": "white"}, "beard": {"style": "short", "color": "white"},
+  "top": {"type": "shirt", "color": "#6fa0a0", "sleeves": "rolled"}, "bottom": {"color": "#6b5a4a"}, "shoes": {"type": "sneakers", "color": "#7a5642"}}
+}
